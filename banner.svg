@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Arthur Lima, IT support and builder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06100d"/>
+      <stop offset="1" stop-color="#0d1f19"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1d3a31" opacity="0.7"/>
+    </pattern>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowG"><stop offset="0" stop-color="#34d399" stop-opacity="0.9"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowR"><stop offset="0" stop-color="#f87171" stop-opacity="0.9"/><stop offset="1" stop-color="#f87171" stop-opacity="0"/></radialGradient>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .g { animation: green 6s infinite; }
+    .r { animation: red 6s infinite; }
+    @keyframes green { 0%,48% { opacity: 1; } 52%,100% { opacity: 0.08; } }
+    @keyframes red   { 0%,48% { opacity: 0.08; } 52%,92% { opacity: 1; } 96%,100% { opacity: 0.08; } }
+    .cap-g { animation: green 6s infinite; }
+    .cap-r { animation: red 6s infinite; }
+    @media (prefers-reduced-motion: reduce) { .g,.r,.cap-g,.cap-r { animation: none; } .r,.cap-r { opacity: 0.2; } }
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <rect x="0" y="316" width="1200" height="4" fill="url(#line)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#1c2f28"/>
+
+  <text x="64" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#34d399" letter-spacing="0.5">// IT support · builder · Cuiabá, Brazil</text>
+  <text x="62" y="186" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="78" font-weight="700" fill="#e7f3ee" letter-spacing="-1.5">Arthur Lima</text>
+  <text x="64" y="232" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="23" fill="#8ba89c">Small, maintainable tools with AI agents, Supabase and Arduino.</text>
+  <text x="64" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#5f7d72">React · TypeScript · SQL · Apps Script · Arduino</text>
+
+  <!-- signal tower -->
+  <g transform="translate(985,40)">
+    <rect x="-3" y="-10" width="6" height="0" fill="none"/>
+    <rect x="-8" y="224" width="16" height="30" rx="3" fill="#15261f" stroke="#1c2f28"/>
+    <rect x="-46" y="244" width="92" height="12" rx="6" fill="#15261f" stroke="#1c2f28"/>
+    <rect x="-44" y="0" width="88" height="232" rx="22" fill="#0b1612" stroke="#1c2f28" stroke-width="2"/>
+    <!-- red lamp -->
+    <circle class="r" cx="0" cy="62" r="64" fill="url(#glowR)"/>
+    <circle cx="0" cy="62" r="29" fill="#2a1414" stroke="#3a1c1c"/>
+    <circle class="r" cx="0" cy="62" r="29" fill="#f87171"/>
+    <ellipse class="r" cx="-9" cy="52" rx="9" ry="6" fill="#fff" opacity="0.35"/>
+    <!-- green lamp -->
+    <circle class="g" cx="0" cy="162" r="64" fill="url(#glowG)"/>
+    <circle cx="0" cy="162" r="29" fill="#0e2a20" stroke="#14382b"/>
+    <circle class="g" cx="0" cy="162" r="29" fill="#34d399"/>
+    <ellipse class="g" cx="-9" cy="152" rx="9" ry="6" fill="#fff" opacity="0.35"/>
+    <text class="cap-r" x="62" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#f87171">unpaid</text>
+    <text class="cap-g" x="62" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#34d399">paid</text>
+  </g>
+</svg>
