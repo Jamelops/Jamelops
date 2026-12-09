@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="196" viewBox="0 0 384 196" role="img" aria-label="field-notes">
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1915"/><stop offset="1" stop-color="#0d1f19"/></linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="383" height="195" rx="14" fill="url(#c)" stroke="#1c2f28"/>
+  <rect x="0.5" y="24" width="3" height="40" rx="1.5" fill="#34d399"/>
+  <text x="24" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" font-weight="700" fill="#e7f3ee">field-notes</text>
+  <rect x="295.6" y="34" width="64.4" height="22" rx="11" fill="none" stroke="#1c2f28"/>
+  <text x="327.8" y="49" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#8ba89c">Lesson</text>
+  <text x="24" y="92" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8ba89c">The signal misbehaved because one wire to the</text>
+  <text x="24" y="114" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8ba89c">validator's power ground was missing. Compare</text>
+  <text x="24" y="136" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8ba89c">against a known-good setup before the code.</text>
+  <rect x="24" y="150" width="94" height="26" rx="13" fill="#0b1612" stroke="#1c2f28"/><text x="71.0" y="167.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#34d399">Debugging</text>
+  <rect x="126" y="150" width="70" height="26" rx="13" fill="#0b1612" stroke="#1c2f28"/><text x="161.0" y="167.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#34d399">Wiring</text>
+  
+</svg>
